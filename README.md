@@ -1,4 +1,5 @@
 # Bruce Helder — Personal Portfolio 🚀
+![Portfolio Preview](screenshots/portfolio-preview.png)
 
 ### Junior Frontend Developer
 
