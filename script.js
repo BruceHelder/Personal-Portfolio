@@ -8,23 +8,28 @@ $(document).ready(function(){
         }
     });
 
-    // toggle menu/navbar script
+// Toggle mobile navigation menu
 $('.menu-btn').click(function(){
-    $('.navbar .menu').taggleClass("active");
-    $('.navbar i').taggleClass("active");
+    $('.navbar .menu').toggleClass("active");
+    $('.navbar i').toggleClass("active");
+});
 
+// Close mobile menu after clicking a navigation link
+$('.navbar .menu li a').click(function(){
+    $('.navbar .menu').removeClass("active");
+    $('.navbar i').removeClass("active");
 });
 
 // typing animation script
 var typed = new Typed(".typing", {
-    strings: ["Webmaster","Developer","YouTuber","Freelancer"],
+    strings: ["Frontend Developer", "Web Developer", "JavaScript Learner"],
     typeSpeed: 100,
     backSpeed: 60,
     loop: true
 });
 
 var typed = new Typed(".typing-2", {
-    strings: ["Webmaster","Developer","YouTuber","Freelancer"],
+    strings: ["Frontend Developer", "Web Application Developer", "JavaScript Enthusiast"],
     typeSpeed: 100,
     backSpeed: 60,
     loop: true
@@ -35,7 +40,7 @@ var typed = new Typed(".typing-2", {
 $(`.carousel`).owlCarousel({
     margin: 20,
     loop: true,
-    autoplayTimeOut: 2000,
+    autoplayTimeout: 2000,
     autoplayHoverPause: true,
     responsive: {
         0:{
@@ -56,61 +61,3 @@ $(`.carousel`).owlCarousel({
 
 });
 
-
-$(document).ready(function(){
-    $(window).scroll(function(){
-        if(this.scrollY > 20){
-            $('.navbar').addClass("sticky");
-        }else{
-            $('.navbar').removeClass("sticky");
-
-        }
-    });
-
-    // toggle menu/navbar script
-$('.menu-btn').click(function(){
-    $('.navbar .menu').taggleClass("active");
-    $('.navbar i').taggleClass("active");
-
-});
-
-// typing animation script
-var typed = new Typed(".typing", {
-    strings: ["Webmaster","Developer","YouTuber","Freelancer"],
-    typeSpeed: 100,
-    backSpeed: 60,
-    loop: true
-});
-
-var typed = new Typed(".typing-2", {
-    strings: ["Webmaster","Developer","YouTuber","Freelancer"],
-    typeSpeed: 100,
-    backSpeed: 60,
-    loop: true
-});
-
-// owl carousel script
-
-$(`.carousel`).owlCarousel({
-    margin: 20,
-    loop: true,
-    autoplayTimeOut: 2000,
-    autoplayHoverPause: true,
-    responsive: {
-        0:{
-            items: 1,
-            nav: false
-        },
-        600:{
-            items: 2,
-            nav: false
-        },
-        1000:{
-            items: 3,
-            nav: false
-        }
-    }
-
-});
-
-});

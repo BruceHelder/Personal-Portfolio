@@ -304,48 +304,37 @@ section .title::after{
     color: crimson;
     background: none;
 }
-.skills .skills-content .right .bars{
+/* Skills list styling */
+
+.skills .skills-content .right .bars {
+    background: #f5f5f5;
+    padding: 15px 20px;
     margin-bottom: 15px;
+    border-left: 4px solid crimson;
+    border-radius: 5px;
+    transition: all 0.3s ease;
 }
-.skills .skills-content .right .info{
+
+.skills .skills-content .right .bars:hover {
+    transform: translateX(5px);
+}
+
+.skills .skills-content .right .info {
     display: flex;
-    margin-bottom: 5px;
     align-items: center;
     justify-content: space-between;
+    gap: 15px;
 }
-.skills .skills-content .right span{
-    font-weight: 500;
+
+.skills .skills-content .right span:first-child {
+    font-weight: 600;
     font-size: 18px;
 }
-.skills .skills-content .right .line{
-    height: 5px;
-    width: 100%;
-    background: lightgrey;
-    position: relative;
-}
-.skills .skills-content .right .line::before{
-    content: "";
-    position: absolute;
-    height: 100%;
-    left: 0;
-    top: 0;
-    background: crimson;
 
-}
-.skills-content .right .html::before{
-    width: 81%;    
-}
-.skills-content .right .css::before{
-    width: 79%;     
-}
-.skills-content .right .js::before{
-    width: 50%;    
-}
-.skills-content .right .wp::before{
-    width: 70%;    
-}
-.skills-content .right .sp::before{
-    width: 70%;    
+.skills .skills-content .right span:last-child {
+    font-size: 14px;
+    color: #555;
+    text-align: right;
 }
 
 
